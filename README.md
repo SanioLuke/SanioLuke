@@ -47,6 +47,93 @@ Good backend work is a user experience too. This is how I think about it:
 
 <img src="assets/divider.svg" alt="" width="100%">
 
+## 📊 Experience at a glance
+
+Live graphs, drawn from the numbers on my resume.
+
+### Where my skills sit
+
+```mermaid
+%%{init: {'theme':'base','themeVariables':{'pie1':'#C8643C','pie2':'#F2A65A','pie3':'#8FA98A','pie4':'#E3B7A0','pie5':'#B9A3C9','pie6':'#E8C26A','pie7':'#7A5C4A','pieTitleTextSize':'18px','pieSectionTextColor':'#3B2A20','pieStrokeColor':'#FFF4E3','pieOuterStrokeColor':'#FBDDBF','fontFamily':'Georgia, serif'}}}%%
+pie showData title Skills by domain (from my resume)
+    "Backend & Distributed Systems" : 11
+    "Databases & Data Modelling" : 8
+    "Testing, Quality & Tuning" : 8
+    "DevOps & Cloud" : 7
+    "API & Integration" : 6
+    "Messaging & Streaming" : 5
+    "Tools & Agile" : 5
+```
+
+### What I've moved the needle on
+
+```mermaid
+%%{init: {'theme':'base','themeVariables':{'xyChart':{'backgroundColor':'#FFF4E3','titleColor':'#3B2A20','xAxisLabelColor':'#3B2A20','xAxisTitleColor':'#7A5C4A','xAxisTickColor':'#7A5C4A','xAxisLineColor':'#7A5C4A','yAxisLabelColor':'#3B2A20','yAxisTitleColor':'#7A5C4A','yAxisTickColor':'#7A5C4A','yAxisLineColor':'#7A5C4A','plotColorPalette':'#C8643C'}}}}%%
+xychart-beta
+    title "Measured improvements delivered (%, low end of each stated range)"
+    x-axis ["Batch speed", "DB latency", "API response", "Deploy effort"]
+    y-axis "Improvement (%)" 0 --> 50
+    bar [40, 25, 20, 30]
+```
+
+### How a typical system of mine fits together
+
+```mermaid
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#FBDDBF','primaryTextColor':'#3B2A20','primaryBorderColor':'#C8643C','lineColor':'#7A5C4A','secondaryColor':'#E3EBDD','tertiaryColor':'#FFF4E3','fontFamily':'Georgia, serif'}}}%%
+flowchart LR
+    C([Client]) --> A[Spring Boot REST API]
+    A <--> R[(Redis cache)]
+    A --> D[(Oracle / PostgreSQL / MySQL)]
+    A -- events --> K{{Kafka topic}}
+    K --> W1[Consumer group]
+    W1 -- fails --> Q[[Dead letter queue]]
+    B[Spring Batch jobs] --> D
+    G[GitLab CI/CD] -. deploys .-> O[Docker on Kubernetes / OpenShift]
+    O -.- A
+```
+
+### The areas I live in
+
+```mermaid
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#FBDDBF','primaryTextColor':'#3B2A20','primaryBorderColor':'#C8643C','lineColor':'#C8643C','secondaryColor':'#E3EBDD','tertiaryColor':'#FFF4E3'}}}%%
+mindmap
+  root((Sanio))
+    Backend craft
+      Java and Spring Boot
+      Microservices
+      Concurrency
+    Event driven
+      Apache Kafka
+      Consumer groups
+      Dead letter queues
+    Data
+      Oracle
+      PostgreSQL
+      Redis caching
+    Delivery
+      Docker and Kubernetes
+      GitLab CI/CD
+      Production support
+    Always learning
+      Android
+      Flutter
+      UI/UX thinking
+```
+
+### My journey so far
+
+```mermaid
+%%{init: {'theme':'base','themeVariables':{'cScale0':'#C8643C','cScale1':'#F2A65A','cScale2':'#8FA98A','cScale3':'#E3B7A0','cScaleLabel0':'#ffffff','cScaleLabel1':'#3B2A20','cScaleLabel2':'#ffffff','cScaleLabel3':'#3B2A20'}}}%%
+timeline
+    title My journey
+    2021 - 2023 : MCA, Amal Jyothi College of Engineering : 8.3 CGPA
+    Mar 2024 : Joined 6D Technologies as Software Engineer : Etisalat UAE ARM platform
+    2024 - Now : Microservices, Kafka, Spring Batch : Performance tuning and production support
+    2026 : Oracle Java Foundations certified
+```
+
+<img src="assets/divider.svg" alt="" width="100%">
+
 ## 🧰 The toolbox
 
 <img src="assets/stack.svg" alt="Tech stack: Backend, Messaging, Data, DevOps, Quality, Tools" width="100%">
