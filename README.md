@@ -1,67 +1,73 @@
-# Sanio Luke Sebastian
+<div align="center">
 
-**Java Backend Engineer** · Microservices · Event-Driven Systems · Enterprise Telecom Platforms
+<img src="assets/header.svg" alt="Sanio Luke Sebastian, Java Backend Engineer" width="100%">
 
-[Portfolio](https://my-portfolio-5cb08.web.app/) · [LinkedIn](https://www.linkedin.com/in/sanio-luke-sebastian-7b48921b0) · [Email](mailto:sanioluke00@gmail.com) · Bengaluru, India
+<br>
 
----
+[![Portfolio](https://img.shields.io/badge/Portfolio-visit-C8643C?style=for-the-badge&logo=firebase&logoColor=white)](https://my-portfolio-5cb08.web.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-connect-8FA98A?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sanio-luke-sebastian-7b48921b0)
+[![Email](https://img.shields.io/badge/Email-say%20hello-F2A65A?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sanioluke00@gmail.com)
+![Location](https://img.shields.io/badge/Bengaluru-India-3B2A20?style=for-the-badge&logo=googlemaps&logoColor=white)
 
-## Professional summary
+</div>
 
-Java backend engineer with nearly 3 years of experience building scalable, secure and high-performance services for enterprise telecom products. I turn customer requirements into production-grade microservices: analysing impact, estimating effort, implementing change requests, tuning performance and supporting releases. I work in Agile Scrum teams with client stakeholders, product owners, business analysts and QA, and I consistently deliver within sprint commitments.
+<img src="assets/divider.svg" alt="" width="100%">
 
-## Experience
+## ☕ A little about me
 
-### Software Engineer, 6D Technologies (Bengaluru) · Mar 2024 – Present
-**Product:** Inventory & Asset Resource Management (ARM) platform for Etisalat UAE, a large-scale telecom product used by enterprise customers.
+Java backend engineer with nearly **3 years** of experience building scalable, secure and high-performance services for **enterprise telecom products**. I turn real customer requirements into production-grade microservices: analysing impact, estimating honestly, implementing change requests, tuning performance and standing by the release when it matters.
 
-**What I do**
-- Design and build microservices with **Java, Spring Boot and JPA/Hibernate** for distributed telecom inventory systems.
-- Implement customer-specific **change requests**, from requirement clarification and impact analysis to estimation and delivery.
-- Provide **production support** during critical releases: hotfixes, incident investigation, war-room troubleshooting and SLA-driven issue resolution.
+I work in Agile Scrum teams alongside client stakeholders, product owners, business analysts and QA, and I care about the experience of everyone who touches a system: the users, the integrators and the on-call engineer.
 
-**Selected impact**
-| Area | Result |
-|---|---|
-| Batch processing | Spring Batch pipelines handling 10K–200K records, **~40% faster** via parallel processing and tuned chunking |
-| Database performance | Query and indexing work across Oracle, PostgreSQL and MySQL, **25%+ lower latency** |
-| API performance | Redis distributed caching, **20–35% faster** API responses |
-| Delivery | Maven + GitLab CI pipelines, **30%+ less deployment effort** |
+<img src="assets/divider.svg" alt="" width="100%">
 
-## Core expertise
+## 🌿 Where I work
 
-| Domain | Strengths |
-|---|---|
-| **Backend engineering** | Java, Spring Boot, Spring Cloud, Spring Batch, REST APIs, TMF APIs, JPA/Hibernate |
-| **Distributed systems** | Microservices architecture, event-driven design, concurrency, multithreading, thread pools and executors, asynchronous processing |
-| **Messaging** | Apache Kafka: topic partitioning, consumer groups, dead letter queues for reliable async processing |
-| **Data** | Oracle, PostgreSQL, MySQL, MongoDB, Redis, data modelling, query optimisation |
-| **DevOps & cloud** | Docker, Kubernetes, OpenShift, GitLab CI/CD, Maven |
-| **Quality** | JUnit, Mockito, integration testing, SonarQube, code reviews, debugging, performance tuning |
-| **API & collaboration** | Swagger/OpenAPI, Postman, API documentation, Jira, Agile Scrum |
+**Software Engineer · 6D Technologies, Bengaluru** · *Mar 2024 – Present*
+Inventory & Asset Resource Management (ARM) platform for **Etisalat UAE**, a large-scale telecom product used by enterprise customers.
 
-## Where I add the most value
+- 🧱 Design **microservices** with Java, Spring Boot and JPA/Hibernate for distributed telecom inventory
+- 📨 Build **event-driven** flows on Apache Kafka with partitioning, consumer groups and DLQs
+- ⚙️ Run **Spring Batch** pipelines over 10K–200K records, plus thread pools and executors for backend throughput
+- 🗄️ Tune **Oracle, PostgreSQL and MySQL** queries, indexes and caching
+- 🚢 Ship via **Docker, Kubernetes/OpenShift**, Maven and GitLab CI
+- 🛟 Support **production releases**: hotfixes, incident investigation and war-room troubleshooting, always against SLAs
 
-- **Performance and throughput:** finding the bottleneck, whether query, cache, thread pool or batch chunk size, and fixing it with measurable results.
-- **Reliable asynchronous processing:** Kafka-based flows that stay correct under retries and failures.
-- **Bridging business and engineering:** translating client requirements into scalable technical solutions and honest estimates.
-- **Production readiness:** tested, containerised, observable services backed by calm, structured incident response.
+### What that delivered
 
-## Selected projects
+<img src="assets/impact.svg" alt="Impact: about 40% faster batch runs, 25%+ lower DB latency, 20 to 35% quicker API responses, 30%+ less deployment effort" width="100%">
 
-| Project | Description | Stack |
-|---|---|---|
-| [Enerlytics](https://github.com/SanioLuke/Enerlytics-Energy-Consumption-Carbon-Intelligence-Platform) | Energy consumption and carbon intelligence platform with JWT auth, RBAC, multi-tenant organisations, meter lifecycle APIs and a Kafka telemetry simulator | Java 21, Spring Boot 3, Kafka, PostgreSQL, Redis, Angular, Docker |
-| [poem-api](https://github.com/SanioLuke/poem-api) | Public API serving Hindi poets and their poems | JavaScript, REST |
-| [Mini-Ordering-App](https://github.com/SanioLuke/Mini-Ordering-App-Room-Database-) | Grocery ordering Android app using Room database | Java, Android |
-| [NewsByte](https://github.com/SanioLuke/NewsByte) | News app consuming public APIs | Java, Android |
+<img src="assets/divider.svg" alt="" width="100%">
 
-## Education & certifications
+## 🎨 My craft, through a UX lens
 
-- **Master of Computer Applications**, Amal Jyothi College of Engineering (APJ Abdul Kalam Technological University), 2021–2023, 8.3 CGPA
-- Oracle Java Foundations: Training and Assessment, 2026
-- Programming in Java, NPTEL (IIT Kharagpur)
+Good backend work is a user experience too. This is how I think about it:
 
-## Get in touch
+<img src="assets/philosophy.svg" alt="Clarity, Speed, Resilience, Empathy" width="100%">
 
-Open to conversations about backend engineering, event-driven architecture and performance engineering. Reach me by [email](mailto:sanioluke00@gmail.com) or on [LinkedIn](https://www.linkedin.com/in/sanio-luke-sebastian-7b48921b0).
+<img src="assets/divider.svg" alt="" width="100%">
+
+## 🧰 The toolbox
+
+<img src="assets/stack.svg" alt="Tech stack: Backend, Messaging, Data, DevOps, Quality, Tools" width="100%">
+
+<img src="assets/divider.svg" alt="" width="100%">
+
+## 🪴 Things I've built
+
+| | Project | What it is | Built with |
+|---|---|---|---|
+| ⚡ | [**Enerlytics**](https://github.com/SanioLuke/Enerlytics-Energy-Consumption-Carbon-Intelligence-Platform) | Energy consumption & carbon intelligence platform: JWT auth, RBAC, multi-tenant organisations, meter lifecycle APIs and a Kafka telemetry simulator | Java 21 · Spring Boot 3 · Kafka · PostgreSQL · Redis · Angular · Docker |
+| 📖 | [**poem-api**](https://github.com/SanioLuke/poem-api) | Public API serving Hindi poets and their poems | JavaScript · REST |
+| 🛒 | [**Mini-Ordering-App**](https://github.com/SanioLuke/Mini-Ordering-App-Room-Database-) | Grocery ordering Android app with a Room database | Java · Android |
+| 📰 | [**NewsByte**](https://github.com/SanioLuke/NewsByte) | News app that pulls the latest stories from public APIs | Java · Android |
+
+## 🎓 Learning & credentials
+
+- **MCA**, Amal Jyothi College of Engineering (APJ Abdul Kalam Technological University), 2021–2023 · 8.3 CGPA
+- **Oracle Java Foundations: Training and Assessment** · 2026
+- **Programming in Java**, NPTEL, authorised by IIT Kharagpur
+
+<br>
+
+<img src="assets/footer.svg" alt="Let's build something warm and reliable" width="100%">
