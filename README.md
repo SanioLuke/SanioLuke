@@ -15,7 +15,7 @@
 
 ## ☕ A little about me
 
-Java Backend Engineer with nearly **3 years of professional experience** building scalable, secure and high-performance applications across **enterprise telecom products and application development**.
+Java Backend Engineer with **3+ years of professional experience** building scalable, secure and high-performance applications across **enterprise telecom products and application development**.
 
 My journey spans Android application development, backend engineering and distributed systems. I specialise in Java, Spring Boot and microservices, translating business requirements into production-ready solutions through system analysis, development, performance optimisation and production support.
 
