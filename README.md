@@ -150,8 +150,8 @@ timeline
     title My journey
     2006 - 2016 : Secondary School Education (1st - 10th) : SSC – 85%
     2016 - 2018 : Higher Secondary Education (11th - 12th) : HSC – 67%
-    2018 - 2021 : Bachelor of Science in Information Technology (BSc IT) : St. Xavier's College, Mumbai : University of Mumbai : 8.4 CGPA
-    2021 - 2023 : Master of Computer Applications (MCA) : APJ Abdul Kalam Technological University (KTU) : 8.3 CGPA
+    2018 - 2021 : Bachelor of Science in Information Technology (BSc IT) : St. Xavier's College Autonomous, Mumbai : University of Mumbai : 8.4 CGPA
+    2021 - 2023 : Master of Computer Applications (MCA) : Amal Jyothi College of Engineering Autonomous : APJ Abdul Kalam Technological University (KTU) : 8.3 CGPA
     Sep 2023 - Feb 2024 : Android & Backend Developer : ItsDigitalEra Marketing Solutions : Native Android applications and Spring Boot backend development
     Mar 2024 - Present : Software Engineer : 6D Technologies : Telecom Product Engineering – ARM : Spring Boot microservices for international clients including Etisalat UAE
 ```
