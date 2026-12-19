@@ -148,7 +148,7 @@ mindmap
 %%{init: {'theme':'base','themeVariables':{'cScale0':'#C8643C','cScale1':'#F2A65A','cScale2':'#8FA98A','cScale3':'#E3B7A0','cScale4':'#B9A3C9','cScaleLabel0':'#ffffff','cScaleLabel1':'#3B2A20','cScaleLabel2':'#ffffff','cScaleLabel3':'#3B2A20','cScaleLabel4':'#ffffff'}}}%%
 timeline
     title My journey
-    2006 - 2015 : Secondary School Education (1st - 10th) : SSC – 85%
+    2006 - 2016 : Secondary School Education (1st - 10th) : SSC – 85%
     2016 - 2018 : Higher Secondary Education (11th - 12th) : HSC – 67%
     2018 - 2021 : Bachelor of Science in Information Technology (BSc IT) : St. Xavier's College, Mumbai : University of Mumbai : 8.4 CGPA
     2021 - 2023 : Master of Computer Applications (MCA) : APJ Abdul Kalam Technological University (KTU) : 8.3 CGPA
